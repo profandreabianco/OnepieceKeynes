@@ -27,7 +27,7 @@ export function LogoutButton() {
       <button
         type="button"
         className="logout-button"
-        title={busy ? 'Uscita in corso…' : 'Esci'}
+        title={busy ? 'Uscita in corso' : 'Esci'}
         aria-label="Esci"
         aria-busy={busy}
         disabled={busy}
